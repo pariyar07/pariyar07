@@ -1,6 +1,6 @@
 # Satyam Pariyar
 
-I build AI agents and the systems around them, and explain how they work.
+I build software, systems and AI agents, and explain how they work.
 
 Full-stack with infrastructure depth. I work across backend, frontend, and
 cloud/DevOps, with a bias toward systems that are correct before they're clever.
@@ -39,8 +39,8 @@ enforcement.
 
 ### Writing
 
-Essays on fundamentals, systems thinking, and what building software
-actually teaches you, plus short videos on how AI actually works.  
+Essays, videos and posts on fundamentals, systems thinking, AI, and what
+building software actually teaches you.  
 → [satyampariyar.com](https://satyampariyar.com)
 
 ---
