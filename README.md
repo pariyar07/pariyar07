@@ -1,5 +1,7 @@
 # Satyam Pariyar
 
+I build software and AI systems, and explain how they work.
+
 Full-stack with infrastructure depth. I work across backend, frontend, and
 cloud/DevOps, with a bias toward systems that are correct before they're clever.
 I cover the full delivery surface: APIs, distributed systems, CI/CD, observability, 
@@ -37,14 +39,16 @@ enforcement.
 
 ### Writing
 
-Essays on fundamentals, systems thinking, and what building software
-actually teaches you.  
+Essays, videos and posts on fundamentals, systems thinking, AI, and what
+building software actually teaches you.  
 → [satyampariyar.com](https://satyampariyar.com)
 
 ---
 
 ### Elsewhere
 
-[X](https://x.com/SPariyar07) ·
+[X](https://x.com/satyampariyar_) ·
+[Instagram](https://www.instagram.com/satyampariyar.dev/) ·
+[YouTube](https://www.youtube.com/@satyam.pariyar) ·
 [LinkedIn](https://www.linkedin.com/in/satyam-pariyar) ·
 [hello@satyampariyar.com](mailto:hello@satyampariyar.com)
