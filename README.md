@@ -1,6 +1,6 @@
 # Satyam Pariyar
 
-I build software, systems and AI agents, and explain how they work.
+I build software and AI systems, and explain how they work.
 
 Full-stack with infrastructure depth. I work across backend, frontend, and
 cloud/DevOps, with a bias toward systems that are correct before they're clever.
